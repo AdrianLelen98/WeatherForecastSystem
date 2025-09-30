@@ -1,0 +1,61 @@
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Ll]ogs/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vscode/
+*.vs/
+
+# Test results
+TestResult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Docker
+*.dockerignore
+docker-compose.override.yml
+docker-compose.override.*.yml
+
+# IDE
+.idea/
+*.swp
+*~
+*.dbmdl
+*.bak
+*.sql
+*.ldf
+*.ndf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (upewnij się, że API keyi nie lądują w repo)
+appsettings.Development.json
+secrets.json
+
+# Publish
+publish/
+dist/
+out/
+
+# Resharper / Rider
+_ReSharper*/
+*.DotSettings.user
+
+# GitHub Copilot / JetBrains
+*.iml

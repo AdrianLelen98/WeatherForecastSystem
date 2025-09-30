@@ -1,0 +1,55 @@
+{
+	"info": {
+		"_postman_id": "52a13a68-2d3d-419d-88ca-5f026cfb12c1",
+		"name": "Weather Forecast",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "44747785",
+		"_collection_link": "https://adrian-2529974.postman.co/workspace/Adrian's-Workspace~e4c7fffe-849f-4c5c-83ce-4c787284a2e3/collection/44747785-52a13a68-2d3d-419d-88ca-5f026cfb12c1?action=share&source=collection_link&creator=44747785"
+	},
+	"item": [
+		{
+			"name": "Get Forecast",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://weatherforecastsystem.azurewebsites.net/WeatherForecast/weatherForecast?country=PL&city=Warsaw&date=2025-09-29",
+					"protocol": "https",
+					"host": [
+						"weatherforecastsystem",
+						"azurewebsites",
+						"net"
+					],
+					"path": [
+						"WeatherForecast",
+						"weatherForecast"
+					],
+					"query": [
+						{
+							"key": "country",
+							"value": "PL"
+						},
+						{
+							"key": "city",
+							"value": "Warsaw"
+						},
+						{
+							"key": "date",
+							"value": "2025-09-29"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Check Health",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "https://weatherforecastsystem.azurewebsites.net/WeatherForecast/health"
+			},
+			"response": []
+		}
+	]
+}
